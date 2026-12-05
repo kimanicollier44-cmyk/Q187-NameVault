@@ -1,0 +1,1 @@
+Q187-NameVault by Darion Kellar: the reserved name bank for the Q187 family: all 9,537 division names from the Q187x51 registry with a three-way collision checker (exact, case-insensitive, normalized) and search, with check, search, and count modes Deterministic. Stdlib-only. Receipt-checked. Docker-ready. Pytest-verified. Fleet-grade. Audit-ready.
